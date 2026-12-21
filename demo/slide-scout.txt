@@ -1,0 +1,6 @@
+$ scout (live: GitHub + npm + Binance public data)
+Repo future-agi/omega: 1 open issues (bug=1).
+Top triage: #630 [P3/bug] FileOmegaAuditLogStore.record() fails on Windows: directory fsync throws EPERM, so the anchor is never written and verifyChain() reports length_anchor_mismatch.
+Dependency drift: none.
+Market (Binance public data, 1h candles): BTCUSDT $45149.51 downtrend (EMA9 < EMA21), RSI14=29.1 (oversold); ETHUSDT $1481.77 downtrend (EMA9 < EMA21), RSI14=35.1 (neutral); SOLUSDT $57.8 downtrend (EMA9 < EMA21), RSI14=30.6 (neutral).
+source errors: none

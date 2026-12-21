@@ -1,0 +1,9 @@
+$ npm test
+✔ classifyIssue sorts bugs, docs, features, questions (1.586488ms)
+✔ triageIssues ignores pull requests and ranks old discussed bugs first (58.546432ms)
+✔ ema and rsi behave on known series (0.961332ms)
+✔ technicalSummary reports trend and momentum from klines (1.125728ms)
+✔ dependencyDrift flags only real drift (1.874831ms)
+✔ factsText and deterministicReply copy numbers, never invent (1.072298ms)
+ℹ pass 6
+ℹ fail 0
