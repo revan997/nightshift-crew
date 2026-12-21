@@ -1,0 +1,5 @@
+node_modules/
+.env
+SUBMISSION.md
+runs/*/checkpoint.json
+*.tmp
