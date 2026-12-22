@@ -26,6 +26,7 @@ test("triageIssues ignores pull requests and ranks old discussed bugs first", ()
 });
 
 test("ema and rsi behave on known series", () => {
+  assert.equal(ema([], 9), null);
   assert.equal(ema([10, 10, 10], 9), 10);
   const rising = Array.from({ length: 30 }, (_, i) => 100 + i);
   assert.equal(rsi(rising), 100);
