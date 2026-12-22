@@ -3,3 +3,5 @@ node_modules/
 SUBMISSION.md
 runs/*/checkpoint.json
 *.tmp
+run-log/overnight.out
+run-log/overnight.pid

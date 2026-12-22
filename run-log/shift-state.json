@@ -1,0 +1,45 @@
+{
+  "startedAt": "2026-12-21T15:13:13.611Z",
+  "endsAt": "2026-12-21T21:13:13.611Z",
+  "shiftHours": 6,
+  "intervalMin": 15,
+  "repo": "future-agi/omega",
+  "passes": [
+    {
+      "runId": "night-pass-01",
+      "startedAt": "2026-12-21T15:13:13.614Z",
+      "finishedAt": "2026-12-21T15:13:17.136Z",
+      "status": "succeeded"
+    },
+    {
+      "runId": "night-pass-02",
+      "startedAt": "2026-12-21T15:28:17.211Z",
+      "finishedAt": "2026-12-21T15:28:20.946Z",
+      "status": "succeeded"
+    },
+    {
+      "runId": "night-pass-03",
+      "startedAt": "2026-12-21T15:43:21.032Z",
+      "finishedAt": "2026-12-21T15:44:22.830Z",
+      "status": "succeeded"
+    },
+    {
+      "runId": "night-pass-04",
+      "startedAt": "2026-12-21T15:59:22.982Z",
+      "finishedAt": "2026-12-21T16:00:25.214Z",
+      "status": "succeeded"
+    },
+    {
+      "runId": "night-pass-05",
+      "startedAt": "2026-12-21T16:15:25.375Z",
+      "finishedAt": "2026-12-21T16:16:27.367Z",
+      "status": "succeeded"
+    },
+    {
+      "runId": "night-pass-06",
+      "startedAt": "2026-12-21T16:31:27.500Z",
+      "finishedAt": "2026-12-21T16:31:30.632Z",
+      "status": "succeeded"
+    }
+  ]
+}
