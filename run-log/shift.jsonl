@@ -1,0 +1,2 @@
+{"ts":"2026-12-22T14:55:11.762Z","pid":17713,"kind":"shift_start","startedAt":"2026-12-22T14:55:11.752Z","endsAt":"2026-12-22T20:55:11.752Z","resumedPasses":0}
+{"ts":"2026-12-22T14:55:15.654Z","pid":17713,"kind":"pass_recorded","runId":"night-pass-01","startedAt":"2026-12-22T14:55:11.764Z","finishedAt":"2026-12-22T14:55:15.653Z","status":"succeeded"}
