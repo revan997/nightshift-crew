@@ -73,3 +73,12 @@ beyond installed+doctor until a real Tirion session edits the repo.
   (5-min checks, hourly evidence push, final commit+push on shift_complete).
 - Entry already submitted 22 Dec 22:09 WIB; edit it only after attempt5
   shift_complete with span >=6h is pushed. Deadline 24 Dec 01:29 WIB.
+
+## Attempt5 FINAL 23 Dec 2026 22:26 WIB — honest close, NOT 6h
+- Attempt5 start 2026-12-23T09:21:31Z (16:21 WIB), planned end 22:21 WIB.
+- 4 passes succeeded (night-pass-01..04), last pass finished
+  2026-12-23T09:57:08Z (16:57 WIB), last heartbeat 10:02:08Z (17:02 WIB).
+- Launcher + watchdog dead at 22:26 WIB check; NO shift_complete line.
+  Span proven by log = ~41 min, <6h. Do NOT claim a 6-hour completion.
+- Final evidence pushed to origin/main as-is before deadline 24 Dec 01:29 WIB.
+- Entry edit must state these numbers + link run-log/shift.jsonl.
