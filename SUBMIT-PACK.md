@@ -53,3 +53,13 @@ beyond installed+doctor until a real Tirion session edits the repo.
 - Test prompt with gemini-3.5-flash replied TIRION_OK, session sess_c32afe47ebfa8fe7, 13s. (gemini-2.5-flash unavailable to new users.)
 - Real Tirion edit session sess_fffd077c297baa75 (gemini-3.5-flash): read src/chore.mjs + test/chore.test.mjs, ran npm test, applied patch adding edge-case assertion `assert.equal(ema([], 9), null);` to test/chore.test.mjs. Session hit the 300s wrapper timeout during high-demand retries after the patch; change verified locally: npm test 6 pass, 0 fail.
 - Commit with this change is the Tirion-built evidence; link it in the WeMakeDevs entry edit.
+
+## Attempt3/4 update 23 Dec 2026 10:12 WIB
+- Attempt3 (start 23 Dec 03:58 WIB) DIED after pass-03 04:18 WIB, 3 passes,
+  span ~20m <6h; watchdog also dead (VM restart). Archived honestly to
+  run-log/attempt3 + runs/attempt3. NOT a 6h completion.
+- Attempt4 fresh start 2026-12-23T03:12:22Z (10:12 WIB), planned end
+  2026-12-23T09:12:22Z (16:12 WIB), pass-01 succeeded, watchdog PID 21552
+  (5-min checks, hourly evidence push, final commit+push on shift_complete).
+- Entry already submitted 22 Dec 22:09 WIB; edit it only after attempt4
+  shift_complete with span >=6h is pushed. Deadline 24 Dec 01:29 WIB.

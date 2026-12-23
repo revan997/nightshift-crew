@@ -1,0 +1,7 @@
+{"ts":"2026-12-22T20:58:07.109Z","pid":13934,"kind":"shift_start","startedAt":"2026-12-22T20:58:07.103Z","endsAt":"2026-12-23T02:58:07.103Z","resumedPasses":0}
+{"ts":"2026-12-22T20:58:09.855Z","pid":13934,"kind":"pass_recorded","runId":"night-pass-01","startedAt":"2026-12-22T20:58:07.110Z","finishedAt":"2026-12-22T20:58:09.855Z","status":"succeeded"}
+{"ts":"2026-12-22T21:03:28.838Z","pid":14551,"kind":"shift_start","startedAt":"2026-12-22T20:58:07.103Z","endsAt":"2026-12-23T02:58:07.103Z","resumedPasses":1}
+{"ts":"2026-12-22T21:03:31.778Z","pid":14551,"kind":"pass_recorded","runId":"night-pass-02","startedAt":"2026-12-22T21:03:28.854Z","finishedAt":"2026-12-22T21:03:31.778Z","status":"succeeded"}
+{"ts":"2026-12-22T21:08:31.926Z","pid":14551,"kind":"heartbeat","nextPassAt":"2026-12-22T21:18:31.779Z"}
+{"ts":"2026-12-22T21:13:32.093Z","pid":14551,"kind":"heartbeat","nextPassAt":"2026-12-22T21:18:31.779Z"}
+{"ts":"2026-12-22T21:18:34.561Z","pid":14551,"kind":"pass_recorded","runId":"night-pass-03","startedAt":"2026-12-22T21:18:31.928Z","finishedAt":"2026-12-22T21:18:34.560Z","status":"succeeded"}
