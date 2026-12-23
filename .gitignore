@@ -7,3 +7,4 @@ run-log/overnight.out
 run-log/overnight.pid
 run-log/watchdog.log
 run-log/watchdog.pid
+runs/**/checkpoint.json

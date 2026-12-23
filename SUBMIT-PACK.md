@@ -63,3 +63,13 @@ beyond installed+doctor until a real Tirion session edits the repo.
   (5-min checks, hourly evidence push, final commit+push on shift_complete).
 - Entry already submitted 22 Dec 22:09 WIB; edit it only after attempt4
   shift_complete with span >=6h is pushed. Deadline 24 Dec 01:29 WIB.
+
+## Attempt4/5 update 23 Dec 2026 16:21 WIB
+- Attempt4 (start 23 Dec 10:12 WIB) DIED after pass-04 10:53 WIB, 4 passes,
+  span ~41m <6h, no shift_complete; launcher+watchdog dead at 16:20 check.
+  Archived honestly to run-log/attempt4 + runs/attempt4. NOT a 6h completion.
+- Attempt5 fresh start 2026-12-23T09:21:31Z (16:21 WIB), planned end
+  2026-12-23T15:21:31Z (22:21 WIB), pass-01 succeeded, watchdog running
+  (5-min checks, hourly evidence push, final commit+push on shift_complete).
+- Entry already submitted 22 Dec 22:09 WIB; edit it only after attempt5
+  shift_complete with span >=6h is pushed. Deadline 24 Dec 01:29 WIB.

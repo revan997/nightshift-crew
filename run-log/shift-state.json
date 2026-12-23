@@ -1,14 +1,14 @@
 {
-  "startedAt": "2026-12-23T03:12:22.440Z",
-  "endsAt": "2026-12-23T09:12:22.440Z",
+  "startedAt": "2026-12-23T09:21:31.847Z",
+  "endsAt": "2026-12-23T15:21:31.847Z",
   "shiftHours": 6,
   "intervalMin": 15,
   "repo": "future-agi/omega",
   "passes": [
     {
       "runId": "night-pass-01",
-      "startedAt": "2026-12-23T03:12:22.454Z",
-      "finishedAt": "2026-12-23T03:12:25.898Z",
+      "startedAt": "2026-12-23T09:21:31.868Z",
+      "finishedAt": "2026-12-23T09:21:36.021Z",
       "status": "succeeded"
     }
   ]

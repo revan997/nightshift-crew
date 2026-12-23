@@ -1,2 +1,2 @@
-{"ts":"2026-12-23T03:12:22.453Z","pid":21396,"kind":"shift_start","startedAt":"2026-12-23T03:12:22.440Z","endsAt":"2026-12-23T09:12:22.440Z","resumedPasses":0}
-{"ts":"2026-12-23T03:12:25.899Z","pid":21396,"kind":"pass_recorded","runId":"night-pass-01","startedAt":"2026-12-23T03:12:22.454Z","finishedAt":"2026-12-23T03:12:25.898Z","status":"succeeded"}
+{"ts":"2026-12-23T09:21:31.867Z","pid":16090,"kind":"shift_start","startedAt":"2026-12-23T09:21:31.847Z","endsAt":"2026-12-23T15:21:31.847Z","resumedPasses":0}
+{"ts":"2026-12-23T09:21:36.021Z","pid":16090,"kind":"pass_recorded","runId":"night-pass-01","startedAt":"2026-12-23T09:21:31.868Z","finishedAt":"2026-12-23T09:21:36.021Z","status":"succeeded"}
